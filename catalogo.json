@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T19:30:25.667Z",
- "signature": "7a600fabe061",
+ "published": "2026-12-01T19:38:08.707Z",
+ "signature": "f59b791ca044",
  "version": 3,
  "branches": {
   "origin": {
@@ -19,7 +19,7 @@
    "labelY": -312,
    "desc": "Ideas para vivir mejor, empezando por las <em>Meditaciones</em> de Marco Aurelio.",
    "family": "Humanidades",
-   "gift": "bonsai",
+   "gift": "nada",
    "version": "b84f2c04c571",
    "file": "ramas/filo.json",
    "ideas": 11,
@@ -33,7 +33,7 @@
    "subtitle": "Escalas del cosmos",
    "desc": "Del Sistema Solar al universo observable: escalas que marean.",
    "family": "Ciencias",
-   "gift": "lugar",
+   "gift": "nada",
    "version": "b8ce4b685c67",
    "file": "ramas/astro.json",
    "ideas": 6,
@@ -47,7 +47,7 @@
    "subtitle": "Energía y tiempo",
    "desc": "Energía, tiempo y las leyes que mueven todo.",
    "family": "Ciencias",
-   "gift": "girasol",
+   "gift": "nada",
    "version": "9894014a7d1a",
    "file": "ramas/fis.json",
    "ideas": 4,
@@ -134,7 +134,7 @@
    "subtitle": "Roma antigua",
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
-   "gift": "lugar",
+   "gift": "nada",
    "version": "5a12b553c47f",
    "file": "ramas/hist.json",
    "ideas": 5,
@@ -399,6 +399,72 @@
     "icon": "star"
    },
    "gift": "bonsai"
+  },
+  {
+   "id": "L3",
+   "name": "test 1",
+   "desc": "",
+   "rule": {
+    "type": "rama",
+    "n": 1,
+    "branch": "filo"
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "bronce",
+    "color": "gold",
+    "icon": "laurel"
+   },
+   "gift": "girasol"
+  },
+  {
+   "id": "L4",
+   "name": "test 2",
+   "desc": "",
+   "rule": {
+    "type": "rama",
+    "n": 1,
+    "branch": "hist"
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "bronce",
+    "color": "gold",
+    "icon": "laurel"
+   },
+   "gift": "bonsai"
+  },
+  {
+   "id": "L5",
+   "name": "test 3",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 1
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "bronce",
+    "color": "gold",
+    "icon": "laurel"
+   },
+   "gift": "lugar"
+  },
+  {
+   "id": "L6",
+   "name": "test 4",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 1
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "bronce",
+    "color": "gold",
+    "icon": "laurel"
+   },
+   "gift": "lugar"
   }
  ],
  "jardin": {
