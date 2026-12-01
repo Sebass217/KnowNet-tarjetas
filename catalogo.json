@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T19:26:06.037Z",
- "signature": "ec384266b1e2",
+ "published": "2026-12-01T19:30:25.667Z",
+ "signature": "7a600fabe061",
  "version": 3,
  "branches": {
   "origin": {
@@ -397,7 +397,8 @@
     "metal": "bronce",
     "color": "astro",
     "icon": "star"
-   }
+   },
+   "gift": "bonsai"
   }
  ],
  "jardin": {
