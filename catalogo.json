@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T13:25:01.218Z",
- "signature": "9b77be03e9a0",
+ "published": "2026-12-01T19:20:54.473Z",
+ "signature": "688d12eb3a37",
  "version": 3,
  "branches": {
   "origin": {
@@ -397,24 +397,169 @@
      {
       "name": "Semilla",
       "riegos": 1,
-      "image": "img/fotos/semilla-girasol-1-acca886d.webp"
+      "image": "img/fotos/semilla-girasol-1-c10d6ce9.webp",
+      "suelo": 2.5
      },
      {
       "name": "Etapa 2",
       "riegos": 1,
-      "image": "img/fotos/semilla-girasol-2-1e691f93.webp"
+      "image": "img/fotos/semilla-girasol-2-ec282142.webp",
+      "suelo": 15.6
      },
      {
       "name": "Brote",
       "riegos": 1,
-      "image": "img/fotos/semilla-girasol-3-dd503a89.webp"
+      "image": "img/fotos/semilla-girasol-3-dd503a89.webp",
+      "suelo": 17.2
      },
      {
       "name": "Adulta",
-      "image": "img/fotos/semilla-girasol-4-d68fafd1.webp"
+      "image": "img/fotos/semilla-girasol-4-d68fafd1.webp",
+      "suelo": 18.6
      }
     ],
     "desc": "Como el Girasol apunta al Sol, tú apuntas al conocimiento."
+   },
+   {
+    "id": "flor",
+    "name": "Flor",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "image": "img/fotos/semilla-flor-1-65c29126.webp",
+      "riegos": 1,
+      "suelo": 2
+     },
+     {
+      "name": "Brote",
+      "image": "img/fotos/semilla-flor-2-59ea4416.webp",
+      "riegos": 1,
+      "suelo": 2
+     },
+     {
+      "name": "Planta joven",
+      "image": "img/fotos/semilla-flor-3-edc7f4b0.webp",
+      "riegos": 1,
+      "suelo": 2
+     },
+     {
+      "name": "Capullo",
+      "image": "img/fotos/semilla-flor-4-3e768d9d.webp",
+      "riegos": 1,
+      "suelo": 2
+     },
+     {
+      "name": "Flor",
+      "image": "img/fotos/semilla-flor-5-56454b31.webp",
+      "suelo": 2
+     }
+    ]
+   },
+   {
+    "id": "arbol",
+    "name": "Árbol",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "image": "img/fotos/semilla-arbol-1-65c29126.webp",
+      "riegos": 2,
+      "suelo": 2
+     },
+     {
+      "name": "Brote",
+      "image": "img/fotos/semilla-arbol-2-22bd363c.webp",
+      "riegos": 2,
+      "suelo": 2
+     },
+     {
+      "name": "Arbolito",
+      "image": "img/fotos/semilla-arbol-3-2b1a14ef.webp",
+      "riegos": 2,
+      "suelo": 2
+     },
+     {
+      "name": "Árbol joven",
+      "image": "img/fotos/semilla-arbol-4-c5bccd35.webp",
+      "riegos": 2,
+      "suelo": 2
+     },
+     {
+      "name": "Árbol",
+      "image": "img/fotos/semilla-arbol-5-78aa53e5.webp",
+      "suelo": 2
+     }
+    ]
+   },
+   {
+    "id": "arbolGrande",
+    "name": "Árbol grande",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "image": "img/fotos/semilla-arbolGrande-1-65c29126.webp",
+      "riegos": 3,
+      "suelo": 2
+     },
+     {
+      "name": "Brote",
+      "image": "img/fotos/semilla-arbolGrande-2-22bd363c.webp",
+      "riegos": 3,
+      "suelo": 2
+     },
+     {
+      "name": "Arbolito",
+      "image": "img/fotos/semilla-arbolGrande-3-35c16c65.webp",
+      "riegos": 3,
+      "suelo": 2
+     },
+     {
+      "name": "Árbol joven",
+      "image": "img/fotos/semilla-arbolGrande-4-54f10124.webp",
+      "riegos": 3,
+      "suelo": 2
+     },
+     {
+      "name": "Árbol grande",
+      "image": "img/fotos/semilla-arbolGrande-5-5e9f6c3a.webp",
+      "suelo": 2
+     }
+    ]
+   },
+   {
+    "id": "bonsai",
+    "name": "Bonsai",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-bonsai-1-f2701ada.webp",
+      "suelo": 3.6
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 2,
+      "image": "img/fotos/semilla-bonsai-2-88b4644a.webp",
+      "suelo": 19.1
+     },
+     {
+      "name": "Etapa 4",
+      "riegos": 2,
+      "image": "img/fotos/semilla-bonsai-3-7c640fba.webp",
+      "suelo": 23.4
+     },
+     {
+      "name": "Brote",
+      "riegos": 3,
+      "image": "img/fotos/semilla-bonsai-4-07601424.webp",
+      "suelo": 9.9
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-bonsai-5-15dd6b45.webp",
+      "suelo": 16.7
+     }
+    ],
+    "desc": "Cuida lo que piensas y haces, como cuidarias de este árbol."
    }
   ],
   "adornos": [
@@ -442,6 +587,21 @@
       {
        "x": 50,
        "y": 50,
+       "w": 100
+      }
+     ],
+     "bonsai": [
+      null,
+      null,
+      null,
+      {
+       "x": 49,
+       "y": 58,
+       "w": 100
+      },
+      {
+       "x": 48.5,
+       "y": 52.5,
        "w": 100
       }
      ]
