@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T11:25:17.862Z",
- "signature": "1680cfb34025",
+ "published": "2026-12-01T13:25:01.218Z",
+ "signature": "9b77be03e9a0",
  "version": 3,
  "branches": {
   "origin": {
@@ -417,6 +417,36 @@
     "desc": "Como el Girasol apunta al Sol, tú apuntas al conocimiento."
    }
   ],
-  "adornos": []
+  "adornos": [
+   {
+    "id": "lucesdenavidad",
+    "name": "luces de navidad",
+    "image": "img/fotos/adorno-lucesdenavidad-3c8f5748.webp",
+    "sobre": {
+     "girasol": [
+      {
+       "x": 50,
+       "y": 50,
+       "w": 100
+      },
+      {
+       "x": 50,
+       "y": 50,
+       "w": 100
+      },
+      {
+       "x": 50,
+       "y": 50,
+       "w": 100
+      },
+      {
+       "x": 50,
+       "y": 50,
+       "w": 100
+      }
+     ]
+    }
+   }
+  ]
  }
 }
