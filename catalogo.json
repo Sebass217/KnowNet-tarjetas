@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-11-26T15:38:25.510Z",
- "signature": "20137a41466c",
+ "published": "2026-12-01T10:31:58.609Z",
+ "signature": "7b296183a008",
  "version": 3,
  "branches": {
   "origin": {
@@ -32,10 +32,11 @@
    "subtitle": "Escalas del cosmos",
    "desc": "Del Sistema Solar al universo observable: escalas que marean.",
    "family": "Ciencias",
-   "version": "1505515f2461",
+   "gift": "arbolGrande",
+   "version": "f7abc1763d78",
    "file": "ramas/astro.json",
-   "ideas": 4,
-   "bytes": 32820
+   "ideas": 6,
+   "bytes": 43226
   },
   "fis": {
    "name": "Física",
@@ -58,10 +59,11 @@
    "subtitle": "La materia",
    "desc": "De qué está hecho el mundo y cómo se transforma.",
    "family": "Ciencias",
-   "version": "0a47938ce083",
+   "gift": "lugar",
+   "version": "3c44b69f93e6",
    "file": "ramas/quim.json",
-   "ideas": 4,
-   "bytes": 24060
+   "ideas": 5,
+   "bytes": 85547
   },
   "bio": {
    "name": "Biología",
@@ -71,10 +73,10 @@
    "subtitle": "La vida",
    "desc": "La vida y sus reglas: evolución, células y genes.",
    "family": "Naturaleza",
-   "version": "0fe2216c0cdd",
+   "version": "5db6342677cc",
    "file": "ramas/bio.json",
-   "ideas": 4,
-   "bytes": 140052
+   "ideas": 5,
+   "bytes": 142272
   },
   "bota": {
    "name": "Botánica",
@@ -99,10 +101,10 @@
    "photos": true,
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
-   "version": "e6a1a0bf7d0f",
+   "version": "0ae580e2b8a9",
    "file": "ramas/zoo.json",
-   "ideas": 4,
-   "bytes": 504758
+   "ideas": 5,
+   "bytes": 584312
   },
   "arte": {
    "name": "Arte",
@@ -113,10 +115,10 @@
    "photos": true,
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
-   "version": "0a2c82782881",
+   "version": "3721c4c9dab7",
    "file": "ramas/arte.json",
-   "ideas": 4,
-   "bytes": 663163
+   "ideas": 5,
+   "bytes": 855086
   },
   "hist": {
    "name": "Historia",
@@ -126,10 +128,11 @@
    "subtitle": "Roma antigua",
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
-   "version": "c76247ba7571",
+   "gift": "arbolGrande",
+   "version": "5a12b553c47f",
    "file": "ramas/hist.json",
-   "ideas": 4,
-   "bytes": 8298
+   "ideas": 5,
+   "bytes": 10014
   },
   "mate": {
    "name": "Matemáticas",
@@ -139,10 +142,11 @@
    "subtitle": "Azar y crecimiento",
    "desc": "Azar, crecimiento y herramientas para pensar con números.",
    "family": "Ciencias",
-   "version": "b00fe7c8d132",
+   "gift": "arbol",
+   "version": "24f7d915b1bc",
    "file": "ramas/mate.json",
-   "ideas": 4,
-   "bytes": 43478
+   "ideas": 5,
+   "bytes": 185547
   },
   "cgen": {
    "name": "Cultura general",
@@ -173,6 +177,7 @@
    "family": "Culturas",
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
+   "gift": "arbol",
    "version": "9b7893ebbf17",
    "file": "ramas/cjap.json",
    "ideas": 1,
@@ -190,10 +195,10 @@
    "family": "Culturas",
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
-   "version": "a461bf77bc4e",
+   "version": "c8c74090fbc0",
    "file": "ramas/cind.json",
-   "ideas": 0,
-   "bytes": 64
+   "ideas": 1,
+   "bytes": 31626
   },
   "salm": {
    "name": "Salud mental",
@@ -230,6 +235,21 @@
    "file": "ramas/salf.json",
    "ideas": 0,
    "bytes": 64
+  },
+  "litera": {
+   "name": "Literatura Universal",
+   "prefix": "LI",
+   "colors": {
+    "light": "#f9f6a9",
+    "dark": "#c0ca8c"
+   },
+   "angle": 120,
+   "hub": "cult",
+   "family": "Culturas",
+   "version": "a461bf77bc4e",
+   "file": "ramas/litera.json",
+   "ideas": 0,
+   "bytes": 66
   }
  },
  "hubs": {
@@ -328,6 +348,10 @@
   [
    "A4",
    "FI2"
+  ],
+  [
+   "A5",
+   "H4"
   ]
  ],
  "logros": [
@@ -363,5 +387,9 @@
     "icon": "star"
    }
   }
- ]
+ ],
+ "jardin": {
+  "semillas": [],
+  "adornos": []
+ }
 }
