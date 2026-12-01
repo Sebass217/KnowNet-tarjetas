@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T10:38:35.190Z",
- "signature": "3177f3fb379c",
+ "published": "2026-12-01T11:25:17.862Z",
+ "signature": "1680cfb34025",
  "version": 3,
  "branches": {
   "origin": {
@@ -389,7 +389,34 @@
   }
  ],
  "jardin": {
-  "semillas": [],
+  "semillas": [
+   {
+    "id": "girasol",
+    "name": "girasol",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-girasol-1-acca886d.webp"
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 1,
+      "image": "img/fotos/semilla-girasol-2-1e691f93.webp"
+     },
+     {
+      "name": "Brote",
+      "riegos": 1,
+      "image": "img/fotos/semilla-girasol-3-dd503a89.webp"
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-girasol-4-d68fafd1.webp"
+     }
+    ],
+    "desc": "Como el Girasol apunta al Sol, tú apuntas al conocimiento."
+   }
+  ],
   "adornos": []
  }
 }
