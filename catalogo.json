@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-01T19:38:08.707Z",
- "signature": "f59b791ca044",
+ "published": "2026-12-02T06:29:02.477Z",
+ "signature": "0f7950dcd4ee",
  "version": 3,
  "branches": {
   "origin": {
@@ -465,6 +465,22 @@
     "icon": "laurel"
    },
    "gift": "lugar"
+  },
+  {
+   "id": "L7",
+   "name": "test5",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 2
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "bronce",
+    "color": "gold",
+    "icon": "laurel"
+   },
+   "gift": "adorno:lucesdenavidad"
   }
  ],
  "jardin": {
