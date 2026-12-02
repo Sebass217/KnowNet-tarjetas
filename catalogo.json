@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-02T11:11:22.694Z",
- "signature": "84827931ab7d",
+ "published": "2026-12-02T11:30:42.282Z",
+ "signature": "5d0f0619b796",
  "version": 3,
  "branches": {
   "origin": {
@@ -34,10 +34,10 @@
    "desc": "Del Sistema Solar al universo observable: escalas que marean.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "b8ce4b685c67",
+   "version": "afbc59a66c7c",
    "file": "ramas/astro.json",
-   "ideas": 6,
-   "bytes": 43299
+   "ideas": 7,
+   "bytes": 174382
   },
   "fis": {
    "name": "Física",
@@ -48,10 +48,10 @@
    "desc": "Energía, tiempo y las leyes que mueven todo.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "518ac7789625",
+   "version": "9c0e4c302b28",
    "file": "ramas/fis.json",
-   "ideas": 5,
-   "bytes": 354632
+   "ideas": 6,
+   "bytes": 356648
   },
   "quim": {
    "name": "Química",
@@ -76,10 +76,10 @@
    "desc": "La vida y sus reglas: evolución, células y genes.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "e9573b597c39",
+   "version": "de1abcc5c121",
    "file": "ramas/bio.json",
-   "ideas": 5,
-   "bytes": 142402
+   "ideas": 6,
+   "bytes": 413564
   },
   "bota": {
    "name": "Botánica",
@@ -106,10 +106,10 @@
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "a33b43489957",
+   "version": "d5a960ce9e88",
    "file": "ramas/zoo.json",
-   "ideas": 7,
-   "bytes": 712939
+   "ideas": 8,
+   "bytes": 807340
   },
   "arte": {
    "name": "Arte",
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "286703688baf",
+   "version": "8719d6eb42a9",
    "file": "ramas/arte.json",
-   "ideas": 6,
-   "bytes": 986445
+   "ideas": 7,
+   "bytes": 1249894
   },
   "hist": {
    "name": "Historia",
@@ -135,10 +135,10 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "cd2b34faa0a0",
+   "version": "a588820aec51",
    "file": "ramas/hist.json",
-   "ideas": 6,
-   "bytes": 112175
+   "ideas": 7,
+   "bytes": 190999
   },
   "mate": {
    "name": "Matemáticas",
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "0d379a83f720",
+   "version": "db1e85101799",
    "file": "ramas/cgen.json",
-   "ideas": 3,
-   "bytes": 97419
+   "ideas": 4,
+   "bytes": 108170
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "88db3b9d9458",
+   "version": "0ed6d3c1b922",
    "file": "ramas/cjap.json",
-   "ideas": 3,
-   "bytes": 452399
+   "ideas": 4,
+   "bytes": 614189
   },
   "cind": {
    "name": "Cultura india",
@@ -203,10 +203,10 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "a654272b058e",
+   "version": "44878078b874",
    "file": "ramas/cind.json",
-   "ideas": 3,
-   "bytes": 128662
+   "ideas": 4,
+   "bytes": 272838
   },
   "salm": {
    "name": "Salud mental",
@@ -257,10 +257,10 @@
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "7b3fd664000d",
+   "version": "f0f76529c82c",
    "file": "ramas/litera.json",
-   "ideas": 4,
-   "bytes": 321274
+   "ideas": 5,
+   "bytes": 323496
   }
  },
  "hubs": {
@@ -379,6 +379,18 @@
   [
    "BO7",
    "AN2"
+  ],
+  [
+   "CG5",
+   "M3"
+  ],
+  [
+   "A6",
+   "BO6"
+  ],
+  [
+   "H7",
+   "CG3"
   ]
  ],
  "logros": [
