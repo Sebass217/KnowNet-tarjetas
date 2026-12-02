@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-02T06:29:02.477Z",
- "signature": "0f7950dcd4ee",
+ "published": "2026-12-02T08:42:03.423Z",
+ "signature": "66e126949065",
  "version": 3,
  "branches": {
   "origin": {
@@ -48,10 +48,10 @@
    "desc": "Energía, tiempo y las leyes que mueven todo.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "9894014a7d1a",
+   "version": "518ac7789625",
    "file": "ramas/fis.json",
-   "ideas": 4,
-   "bytes": 277567
+   "ideas": 5,
+   "bytes": 354632
   },
   "quim": {
    "name": "Química",
@@ -91,10 +91,10 @@
    "desc": "Plantas asombrosas, con fotos: cómo viven, comen y se defienden.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "05ca34971747",
+   "version": "bd76682f911b",
    "file": "ramas/bota.json",
-   "ideas": 5,
-   "bytes": 544734
+   "ideas": 6,
+   "bytes": 651316
   },
   "zoo": {
    "name": "Animales",
@@ -106,10 +106,10 @@
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "99574cdda40e",
+   "version": "5f635af0ed20",
    "file": "ramas/zoo.json",
-   "ideas": 5,
-   "bytes": 584566
+   "ideas": 6,
+   "bytes": 649613
   },
   "arte": {
    "name": "Arte",
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "32fa33598313",
+   "version": "286703688baf",
    "file": "ramas/arte.json",
-   "ideas": 5,
-   "bytes": 855333
+   "ideas": 6,
+   "bytes": 986445
   },
   "hist": {
    "name": "Historia",
@@ -135,10 +135,10 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "5a12b553c47f",
+   "version": "cd2b34faa0a0",
    "file": "ramas/hist.json",
-   "ideas": 5,
-   "bytes": 10014
+   "ideas": 6,
+   "bytes": 112175
   },
   "mate": {
    "name": "Matemáticas",
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "a461bf77bc4e",
+   "version": "61073b534409",
    "file": "ramas/cgen.json",
-   "ideas": 0,
-   "bytes": 64
+   "ideas": 1,
+   "bytes": 2412
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "9b7893ebbf17",
+   "version": "39e94c61a233",
    "file": "ramas/cjap.json",
-   "ideas": 1,
-   "bytes": 88254
+   "ideas": 2,
+   "bytes": 392940
   },
   "cind": {
    "name": "Cultura india",
@@ -203,10 +203,10 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "c8c74090fbc0",
+   "version": "db43f4ac7520",
    "file": "ramas/cind.json",
-   "ideas": 1,
-   "bytes": 31626
+   "ideas": 2,
+   "bytes": 126160
   },
   "salm": {
    "name": "Salud mental",
@@ -250,17 +250,17 @@
    "name": "Literatura Universal",
    "prefix": "LI",
    "colors": {
-    "light": "#f9f6a9",
+    "light": "#d0cc58",
     "dark": "#c0ca8c"
    },
    "angle": 120,
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "a461bf77bc4e",
+   "version": "6c8ae2c41e07",
    "file": "ramas/litera.json",
-   "ideas": 0,
-   "bytes": 66
+   "ideas": 2,
+   "bytes": 203035
   }
  },
  "hubs": {
@@ -363,6 +363,14 @@
   [
    "A5",
    "H4"
+  ],
+  [
+   "CI2",
+   "M3"
+  ],
+  [
+   "FI5",
+   "QU5"
   ]
  ],
  "logros": [
@@ -372,13 +380,13 @@
    "desc": "Dominaste 10 tarjetas de historia",
    "rule": {
     "type": "rama",
-    "n": 10,
-    "branch": "hist"
+    "branch": "hist",
+    "n": 5
    },
    "medal": {
-    "shape": "cinta",
+    "shape": "escudo",
     "metal": "bronce",
-    "color": "gold",
+    "color": "hist",
     "icon": "laurel"
    },
    "gift": "lugar"
@@ -398,89 +406,40 @@
     "color": "astro",
     "icon": "star"
    },
-   "gift": "bonsai"
-  },
-  {
-   "id": "L3",
-   "name": "test 1",
-   "desc": "",
-   "rule": {
-    "type": "rama",
-    "n": 1,
-    "branch": "filo"
-   },
-   "medal": {
-    "shape": "moneda",
-    "metal": "bronce",
-    "color": "gold",
-    "icon": "laurel"
-   },
    "gift": "girasol"
   },
   {
-   "id": "L4",
-   "name": "test 2",
-   "desc": "",
+   "id": "L3",
+   "name": "Conocedor cultural",
+   "desc": "Conocer otras culturas te permite pensar distinto, sigue así!",
    "rule": {
     "type": "rama",
-    "n": 1,
-    "branch": "hist"
+    "n": 5,
+    "branch": "cjap"
    },
    "medal": {
-    "shape": "moneda",
+    "shape": "hexagono",
     "metal": "bronce",
-    "color": "gold",
+    "color": "cjap",
     "icon": "laurel"
    },
    "gift": "bonsai"
   },
   {
-   "id": "L5",
-   "name": "test 3",
+   "id": "L4",
+   "name": "Interes por la filosofía",
    "desc": "",
    "rule": {
     "type": "total",
-    "n": 1
+    "n": 5
    },
    "medal": {
-    "shape": "moneda",
+    "shape": "cinta",
     "metal": "bronce",
-    "color": "gold",
+    "color": "filo",
     "icon": "laurel"
    },
    "gift": "lugar"
-  },
-  {
-   "id": "L6",
-   "name": "test 4",
-   "desc": "",
-   "rule": {
-    "type": "total",
-    "n": 1
-   },
-   "medal": {
-    "shape": "moneda",
-    "metal": "bronce",
-    "color": "gold",
-    "icon": "laurel"
-   },
-   "gift": "lugar"
-  },
-  {
-   "id": "L7",
-   "name": "test5",
-   "desc": "",
-   "rule": {
-    "type": "total",
-    "n": 2
-   },
-   "medal": {
-    "shape": "moneda",
-    "metal": "bronce",
-    "color": "gold",
-    "icon": "laurel"
-   },
-   "gift": "adorno:lucesdenavidad"
   }
  ],
  "jardin": {
@@ -514,111 +473,6 @@
      }
     ],
     "desc": "Como el Girasol apunta al Sol, tú apuntas al conocimiento."
-   },
-   {
-    "id": "flor",
-    "name": "Flor",
-    "etapas": [
-     {
-      "name": "Semilla",
-      "image": "img/fotos/semilla-flor-1-65c29126.webp",
-      "riegos": 1,
-      "suelo": 2
-     },
-     {
-      "name": "Brote",
-      "image": "img/fotos/semilla-flor-2-59ea4416.webp",
-      "riegos": 1,
-      "suelo": 2
-     },
-     {
-      "name": "Planta joven",
-      "image": "img/fotos/semilla-flor-3-edc7f4b0.webp",
-      "riegos": 1,
-      "suelo": 2
-     },
-     {
-      "name": "Capullo",
-      "image": "img/fotos/semilla-flor-4-3e768d9d.webp",
-      "riegos": 1,
-      "suelo": 2
-     },
-     {
-      "name": "Flor",
-      "image": "img/fotos/semilla-flor-5-56454b31.webp",
-      "suelo": 2
-     }
-    ]
-   },
-   {
-    "id": "arbol",
-    "name": "Árbol",
-    "etapas": [
-     {
-      "name": "Semilla",
-      "image": "img/fotos/semilla-arbol-1-65c29126.webp",
-      "riegos": 2,
-      "suelo": 2
-     },
-     {
-      "name": "Brote",
-      "image": "img/fotos/semilla-arbol-2-22bd363c.webp",
-      "riegos": 2,
-      "suelo": 2
-     },
-     {
-      "name": "Arbolito",
-      "image": "img/fotos/semilla-arbol-3-2b1a14ef.webp",
-      "riegos": 2,
-      "suelo": 2
-     },
-     {
-      "name": "Árbol joven",
-      "image": "img/fotos/semilla-arbol-4-c5bccd35.webp",
-      "riegos": 2,
-      "suelo": 2
-     },
-     {
-      "name": "Árbol",
-      "image": "img/fotos/semilla-arbol-5-78aa53e5.webp",
-      "suelo": 2
-     }
-    ]
-   },
-   {
-    "id": "arbolGrande",
-    "name": "Árbol grande",
-    "etapas": [
-     {
-      "name": "Semilla",
-      "image": "img/fotos/semilla-arbolGrande-1-65c29126.webp",
-      "riegos": 3,
-      "suelo": 2
-     },
-     {
-      "name": "Brote",
-      "image": "img/fotos/semilla-arbolGrande-2-22bd363c.webp",
-      "riegos": 3,
-      "suelo": 2
-     },
-     {
-      "name": "Arbolito",
-      "image": "img/fotos/semilla-arbolGrande-3-35c16c65.webp",
-      "riegos": 3,
-      "suelo": 2
-     },
-     {
-      "name": "Árbol joven",
-      "image": "img/fotos/semilla-arbolGrande-4-54f10124.webp",
-      "riegos": 3,
-      "suelo": 2
-     },
-     {
-      "name": "Árbol grande",
-      "image": "img/fotos/semilla-arbolGrande-5-5e9f6c3a.webp",
-      "suelo": 2
-     }
-    ]
    },
    {
     "id": "bonsai",
