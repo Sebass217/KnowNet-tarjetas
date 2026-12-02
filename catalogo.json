@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-02T08:42:03.423Z",
- "signature": "66e126949065",
+ "published": "2026-12-02T11:11:22.694Z",
+ "signature": "84827931ab7d",
  "version": 3,
  "branches": {
   "origin": {
@@ -62,10 +62,10 @@
    "desc": "De qué está hecho el mundo y cómo se transforma.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "a595c269bcfc",
+   "version": "5ecce3700ca9",
    "file": "ramas/quim.json",
-   "ideas": 5,
-   "bytes": 85618
+   "ideas": 6,
+   "bytes": 124514
   },
   "bio": {
    "name": "Biología",
@@ -91,10 +91,10 @@
    "desc": "Plantas asombrosas, con fotos: cómo viven, comen y se defienden.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "bd76682f911b",
+   "version": "5ecc66788713",
    "file": "ramas/bota.json",
-   "ideas": 6,
-   "bytes": 651316
+   "ideas": 7,
+   "bytes": 741660
   },
   "zoo": {
    "name": "Animales",
@@ -106,10 +106,10 @@
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "5f635af0ed20",
+   "version": "a33b43489957",
    "file": "ramas/zoo.json",
-   "ideas": 6,
-   "bytes": 649613
+   "ideas": 7,
+   "bytes": 712939
   },
   "arte": {
    "name": "Arte",
@@ -149,10 +149,10 @@
    "desc": "Azar, crecimiento y herramientas para pensar con números.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "4c19df3c13e4",
+   "version": "61bb00251644",
    "file": "ramas/mate.json",
-   "ideas": 5,
-   "bytes": 185687
+   "ideas": 6,
+   "bytes": 216143
   },
   "cgen": {
    "name": "Cultura general",
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "61073b534409",
+   "version": "0d379a83f720",
    "file": "ramas/cgen.json",
-   "ideas": 1,
-   "bytes": 2412
+   "ideas": 3,
+   "bytes": 97419
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "39e94c61a233",
+   "version": "88db3b9d9458",
    "file": "ramas/cjap.json",
-   "ideas": 2,
-   "bytes": 392940
+   "ideas": 3,
+   "bytes": 452399
   },
   "cind": {
    "name": "Cultura india",
@@ -203,10 +203,10 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "db43f4ac7520",
+   "version": "a654272b058e",
    "file": "ramas/cind.json",
-   "ideas": 2,
-   "bytes": 126160
+   "ideas": 3,
+   "bytes": 128662
   },
   "salm": {
    "name": "Salud mental",
@@ -257,10 +257,10 @@
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "6c8ae2c41e07",
+   "version": "7b3fd664000d",
    "file": "ramas/litera.json",
-   "ideas": 2,
-   "bytes": 203035
+   "ideas": 4,
+   "bytes": 321274
   }
  },
  "hubs": {
@@ -371,6 +371,14 @@
   [
    "FI5",
    "QU5"
+  ],
+  [
+   "CG4",
+   "M5"
+  ],
+  [
+   "BO7",
+   "AN2"
   ]
  ],
  "logros": [
@@ -440,6 +448,23 @@
     "icon": "laurel"
    },
    "gift": "lugar"
+  },
+  {
+   "id": "L5",
+   "name": "Feliz Navidad",
+   "desc": "El espiritu navideño se puede apreciar.",
+   "rule": {
+    "type": "rama",
+    "n": 1,
+    "branch": "cgen"
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "oro",
+    "color": "#f0003c",
+    "icon": "flower"
+   },
+   "gift": "adorno:lucesdenavidad"
   }
  ],
  "jardin": {
