@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-03T09:25:47.564Z",
- "signature": "29120aca7a8a",
+ "published": "2026-12-03T09:46:45.211Z",
+ "signature": "ab6fae901717",
  "version": 3,
  "branches": {
   "origin": {
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "f72b84c27dd5",
+   "version": "8eb918f05bb4",
    "file": "ramas/arte.json",
    "ideas": 8,
-   "bytes": 1521026
+   "bytes": 1521028
   },
   "hist": {
    "name": "Historia",
@@ -135,7 +135,7 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "a588820aec51",
+   "version": "e0fb81615543",
    "file": "ramas/hist.json",
    "ideas": 7,
    "bytes": 190999
@@ -361,10 +361,6 @@
    "FI2"
   ],
   [
-   "A5",
-   "H4"
-  ],
-  [
    "CI2",
    "M3"
   ],
@@ -391,10 +387,6 @@
   [
    "H7",
    "CG3"
-  ],
-  [
-   "CG6",
-   "H4"
   ],
   [
    "QU7",
