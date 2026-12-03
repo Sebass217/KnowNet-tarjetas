@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-03T10:23:54.861Z",
- "signature": "3324f31c724c",
+ "published": "2026-12-03T13:40:13.861Z",
+ "signature": "9a7203ad44e2",
  "version": 3,
  "branches": {
   "origin": {
@@ -20,10 +20,10 @@
    "desc": "Ideas para vivir mejor, empezando por las <em>Meditaciones</em> de Marco Aurelio.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "b84f2c04c571",
+   "version": "7fc39eb76778",
    "file": "ramas/filo.json",
    "ideas": 11,
-   "bytes": 19012
+   "bytes": 19015
   },
   "astro": {
    "name": "Astronomía",
@@ -34,10 +34,10 @@
    "desc": "Del Sistema Solar al universo observable: escalas que marean.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "afbc59a66c7c",
+   "version": "1a2a1391b526",
    "file": "ramas/astro.json",
    "ideas": 7,
-   "bytes": 174382
+   "bytes": 174383
   },
   "fis": {
    "name": "Física",
@@ -48,10 +48,10 @@
    "desc": "Energía, tiempo y las leyes que mueven todo.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "cd98a87aa447",
+   "version": "af87a2f0c262",
    "file": "ramas/fis.json",
    "ideas": 7,
-   "bytes": 448494
+   "bytes": 448492
   },
   "quim": {
    "name": "Química",
@@ -62,7 +62,7 @@
    "desc": "De qué está hecho el mundo y cómo se transforma.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "2ae5a2189763",
+   "version": "fc04f52f7591",
    "file": "ramas/quim.json",
    "ideas": 7,
    "bytes": 126145
@@ -76,7 +76,7 @@
    "desc": "La vida y sus reglas: evolución, células y genes.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "ce0443fab3a8",
+   "version": "09efd6673f5b",
    "file": "ramas/bio.json",
    "ideas": 7,
    "bytes": 512770
@@ -91,10 +91,10 @@
    "desc": "Plantas asombrosas, con fotos: cómo viven, comen y se defienden.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "108c75286af0",
+   "version": "38fd52a04264",
    "file": "ramas/bota.json",
    "ideas": 8,
-   "bytes": 998528
+   "bytes": 998532
   },
   "zoo": {
    "name": "Animales",
@@ -106,10 +106,10 @@
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "d5a960ce9e88",
+   "version": "ea2df15482e6",
    "file": "ramas/zoo.json",
    "ideas": 8,
-   "bytes": 807340
+   "bytes": 807346
   },
   "arte": {
    "name": "Arte",
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "8eb918f05bb4",
+   "version": "5b3f3aea287b",
    "file": "ramas/arte.json",
    "ideas": 8,
-   "bytes": 1521028
+   "bytes": 1521035
   },
   "hist": {
    "name": "Historia",
@@ -135,7 +135,7 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "d20546eaa087",
+   "version": "b8713cfc54d8",
    "file": "ramas/hist.json",
    "ideas": 7,
    "bytes": 191001
@@ -149,7 +149,7 @@
    "desc": "Azar, crecimiento y herramientas para pensar con números.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "dd1ca8e35a0c",
+   "version": "f918a225367a",
    "file": "ramas/mate.json",
    "ideas": 7,
    "bytes": 236571
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "74526086fb64",
+   "version": "5c8432fc6e84",
    "file": "ramas/cgen.json",
    "ideas": 5,
-   "bytes": 110090
+   "bytes": 110094
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "be832e3a5c33",
+   "version": "2c0b9fd999af",
    "file": "ramas/cjap.json",
    "ideas": 5,
-   "bytes": 638427
+   "bytes": 638428
   },
   "cind": {
    "name": "Cultura india",
@@ -203,7 +203,7 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "86f87cbae9ab",
+   "version": "f58f6d299303",
    "file": "ramas/cind.json",
    "ideas": 5,
    "bytes": 327529
@@ -257,17 +257,17 @@
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "3795af350e99",
+   "version": "42c929e026c4",
    "file": "ramas/litera.json",
    "ideas": 6,
-   "bytes": 505419
+   "bytes": 505426
   }
  },
  "hubs": {
   "cult": {
    "name": "Culturas",
-   "x": -750,
-   "y": -1300,
+   "x": -960,
+   "y": -1700,
    "colors": {
     "light": "#8A5A2B",
     "dark": "#E0B07A"
@@ -277,8 +277,8 @@
   },
   "bien": {
    "name": "Bienestar",
-   "x": -920,
-   "y": 1180,
+   "x": -930,
+   "y": 1380,
    "colors": {
     "light": "#2B7C8C",
     "dark": "#74CFE0"
@@ -309,18 +309,6 @@
    "M2"
   ],
   [
-   "F9",
-   "A2"
-  ],
-  [
-   "F10",
-   "A3"
-  ],
-  [
-   "AR2",
-   "A3"
-  ],
-  [
    "QU2",
    "F9"
   ],
@@ -331,14 +319,6 @@
   [
    "B1",
    "BO2"
-  ],
-  [
-   "FI1",
-   "QU2"
-  ],
-  [
-   "FI2",
-   "A1"
   ],
   [
    "B3",
@@ -369,28 +349,20 @@
    "QU5"
   ],
   [
-   "CG4",
-   "M5"
-  ],
-  [
    "BO7",
    "AN2"
-  ],
-  [
-   "CG5",
-   "M3"
   ],
   [
    "A6",
    "BO6"
   ],
   [
-   "H7",
-   "CG3"
-  ],
-  [
    "QU7",
    "BO1"
+  ],
+  [
+   "AR4",
+   "CJ4"
   ]
  ],
  "logros": [
