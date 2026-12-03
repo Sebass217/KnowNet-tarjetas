@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-03T09:46:45.211Z",
- "signature": "ab6fae901717",
+ "published": "2026-12-03T10:23:54.861Z",
+ "signature": "3324f31c724c",
  "version": 3,
  "branches": {
   "origin": {
@@ -135,10 +135,10 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "e0fb81615543",
+   "version": "d20546eaa087",
    "file": "ramas/hist.json",
    "ideas": 7,
-   "bytes": 190999
+   "bytes": 191001
   },
   "mate": {
    "name": "Matemáticas",
