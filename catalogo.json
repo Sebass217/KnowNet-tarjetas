@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-02T11:30:42.282Z",
- "signature": "5d0f0619b796",
+ "published": "2026-12-03T09:25:47.564Z",
+ "signature": "29120aca7a8a",
  "version": 3,
  "branches": {
   "origin": {
@@ -48,10 +48,10 @@
    "desc": "Energía, tiempo y las leyes que mueven todo.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "9c0e4c302b28",
+   "version": "cd98a87aa447",
    "file": "ramas/fis.json",
-   "ideas": 6,
-   "bytes": 356648
+   "ideas": 7,
+   "bytes": 448494
   },
   "quim": {
    "name": "Química",
@@ -62,10 +62,10 @@
    "desc": "De qué está hecho el mundo y cómo se transforma.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "5ecce3700ca9",
+   "version": "2ae5a2189763",
    "file": "ramas/quim.json",
-   "ideas": 6,
-   "bytes": 124514
+   "ideas": 7,
+   "bytes": 126145
   },
   "bio": {
    "name": "Biología",
@@ -76,10 +76,10 @@
    "desc": "La vida y sus reglas: evolución, células y genes.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "de1abcc5c121",
+   "version": "ce0443fab3a8",
    "file": "ramas/bio.json",
-   "ideas": 6,
-   "bytes": 413564
+   "ideas": 7,
+   "bytes": 512770
   },
   "bota": {
    "name": "Botánica",
@@ -91,10 +91,10 @@
    "desc": "Plantas asombrosas, con fotos: cómo viven, comen y se defienden.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "5ecc66788713",
+   "version": "108c75286af0",
    "file": "ramas/bota.json",
-   "ideas": 7,
-   "bytes": 741660
+   "ideas": 8,
+   "bytes": 998528
   },
   "zoo": {
    "name": "Animales",
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "8719d6eb42a9",
+   "version": "f72b84c27dd5",
    "file": "ramas/arte.json",
-   "ideas": 7,
-   "bytes": 1249894
+   "ideas": 8,
+   "bytes": 1521026
   },
   "hist": {
    "name": "Historia",
@@ -149,10 +149,10 @@
    "desc": "Azar, crecimiento y herramientas para pensar con números.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "61bb00251644",
+   "version": "dd1ca8e35a0c",
    "file": "ramas/mate.json",
-   "ideas": 6,
-   "bytes": 216143
+   "ideas": 7,
+   "bytes": 236571
   },
   "cgen": {
    "name": "Cultura general",
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "db1e85101799",
+   "version": "74526086fb64",
    "file": "ramas/cgen.json",
-   "ideas": 4,
-   "bytes": 108170
+   "ideas": 5,
+   "bytes": 110090
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "0ed6d3c1b922",
+   "version": "be832e3a5c33",
    "file": "ramas/cjap.json",
-   "ideas": 4,
-   "bytes": 614189
+   "ideas": 5,
+   "bytes": 638427
   },
   "cind": {
    "name": "Cultura india",
@@ -203,10 +203,10 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "44878078b874",
+   "version": "86f87cbae9ab",
    "file": "ramas/cind.json",
-   "ideas": 4,
-   "bytes": 272838
+   "ideas": 5,
+   "bytes": 327529
   },
   "salm": {
    "name": "Salud mental",
@@ -257,10 +257,10 @@
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "f0f76529c82c",
+   "version": "3795af350e99",
    "file": "ramas/litera.json",
-   "ideas": 5,
-   "bytes": 323496
+   "ideas": 6,
+   "bytes": 505419
   }
  },
  "hubs": {
@@ -391,6 +391,14 @@
   [
    "H7",
    "CG3"
+  ],
+  [
+   "CG6",
+   "H4"
+  ],
+  [
+   "QU7",
+   "BO1"
   ]
  ],
  "logros": [
@@ -466,9 +474,8 @@
    "name": "Feliz Navidad",
    "desc": "El espiritu navideño se puede apreciar.",
    "rule": {
-    "type": "rama",
-    "n": 1,
-    "branch": "cgen"
+    "type": "total",
+    "n": 1
    },
    "medal": {
     "shape": "moneda",
@@ -477,6 +484,54 @@
     "icon": "flower"
    },
    "gift": "adorno:lucesdenavidad"
+  },
+  {
+   "id": "L6",
+   "name": "Feliz Navidad",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 5
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "oro",
+    "color": "#ee4444",
+    "icon": "flower"
+   },
+   "gift": "adorno:decoracionnavida"
+  },
+  {
+   "id": "L7",
+   "name": "feliz Navidad",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 6
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "oro",
+    "color": "#ec5b5b",
+    "icon": "flower"
+   },
+   "gift": "adorno:feliznavidad"
+  },
+  {
+   "id": "L8",
+   "name": "Feliz Navidad",
+   "desc": "",
+   "rule": {
+    "type": "total",
+    "n": 7
+   },
+   "medal": {
+    "shape": "moneda",
+    "metal": "oro",
+    "color": "#e55259",
+    "icon": "flower"
+   },
+   "gift": "adorno:navidad"
   }
  ],
  "jardin": {
@@ -542,10 +597,150 @@
      {
       "name": "Adulta",
       "image": "img/fotos/semilla-bonsai-5-15dd6b45.webp",
-      "suelo": 16.7
+      "suelo": 13.6
      }
     ],
     "desc": "Cuida lo que piensas y haces, como cuidarias de este árbol."
+   },
+   {
+    "id": "pino",
+    "name": "Pino",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-pino-1-68563e40.webp",
+      "suelo": 5.2
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 2,
+      "image": "img/fotos/semilla-pino-2-cf78e6e1.webp",
+      "suelo": 13.6
+     },
+     {
+      "name": "Brote",
+      "riegos": 2,
+      "image": "img/fotos/semilla-pino-3-47d14dd2.webp",
+      "suelo": 23
+     },
+     {
+      "name": "Etapa 4",
+      "riegos": 3,
+      "image": "img/fotos/semilla-pino-4-a3364778.webp",
+      "suelo": 14.1
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-pino-5-f5fb5c87.webp",
+      "suelo": 11.3
+     }
+    ]
+   },
+   {
+    "id": "araucaria",
+    "name": "Araucaria",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-araucaria-1-18453cb0.webp",
+      "suelo": 3.6
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 2,
+      "image": "img/fotos/semilla-araucaria-2-61a7e8fa.webp",
+      "suelo": 8.7
+     },
+     {
+      "name": "Etapa 3",
+      "riegos": 2,
+      "image": "img/fotos/semilla-araucaria-3-3e4ede8d.webp",
+      "suelo": 14.5
+     },
+     {
+      "name": "Brote",
+      "riegos": 3,
+      "image": "img/fotos/semilla-araucaria-4-0b6cee0f.webp",
+      "suelo": 11.1
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-araucaria-5-3f251daf.webp",
+      "suelo": 13.2
+     }
+    ]
+   },
+   {
+    "id": "rosa",
+    "name": "Rosa",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-rosa-1-41aee8f9.webp",
+      "suelo": 2.4
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 1,
+      "image": "img/fotos/semilla-rosa-2-af9b42e4.webp",
+      "suelo": 11.8
+     },
+     {
+      "name": "Etapa 3",
+      "riegos": 1,
+      "image": "img/fotos/semilla-rosa-3-1dc0064f.webp",
+      "suelo": 16.7
+     },
+     {
+      "name": "Brote",
+      "riegos": 2,
+      "image": "img/fotos/semilla-rosa-4-afb89944.webp",
+      "suelo": 15.6
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-rosa-5-cf561d11.webp",
+      "suelo": 13.2
+     }
+    ]
+   },
+   {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "etapas": [
+     {
+      "name": "Semilla",
+      "riegos": 1,
+      "image": "img/fotos/semilla-blueberry-1-1e8c14ff.webp",
+      "suelo": 4.1
+     },
+     {
+      "name": "Etapa 2",
+      "riegos": 1,
+      "image": "img/fotos/semilla-blueberry-2-9af499f5.webp",
+      "suelo": 12.3
+     },
+     {
+      "name": "Etapa 3",
+      "riegos": 1,
+      "image": "img/fotos/semilla-blueberry-3-167aeb5f.webp",
+      "suelo": 19.8
+     },
+     {
+      "name": "Brote",
+      "riegos": 1,
+      "image": "img/fotos/semilla-blueberry-4-217b8904.webp",
+      "suelo": 13.4
+     },
+     {
+      "name": "Adulta",
+      "image": "img/fotos/semilla-blueberry-5-c1da888e.webp",
+      "suelo": 17.5
+     }
+    ]
    }
   ],
   "adornos": [
@@ -589,6 +784,276 @@
        "x": 48.5,
        "y": 52.5,
        "w": 100
+      }
+     ],
+     "pino": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 49.5,
+       "y": 57,
+       "w": 100
+      }
+     ],
+     "araucaria": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 49.5,
+       "y": 54,
+       "w": 100
+      }
+     ],
+     "rosa": [
+      null,
+      null,
+      null,
+      {
+       "x": 49,
+       "y": 51.5,
+       "w": 100
+      },
+      {
+       "x": 49.5,
+       "y": 54,
+       "w": 100
+      }
+     ],
+     "blueberry": [
+      null,
+      null,
+      null,
+      {
+       "x": 48,
+       "y": 55,
+       "w": 100
+      },
+      {
+       "x": 50,
+       "y": 50,
+       "w": 100
+      }
+     ]
+    }
+   },
+   {
+    "id": "decoracionnavida",
+    "name": "Feliz navidad!",
+    "parpadea": false,
+    "image": "img/fotos/adorno-decoracionnavida-4930067b.webp",
+    "sobre": {
+     "girasol": [
+      null,
+      null,
+      null,
+      {
+       "x": 44.5,
+       "y": 48,
+       "w": 29
+      }
+     ],
+     "bonsai": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 35.5,
+       "y": 67.5,
+       "w": 41
+      }
+     ],
+     "pino": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 70.5,
+       "y": 66.5,
+       "w": 33
+      }
+     ],
+     "araucaria": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 76,
+       "y": 54.5,
+       "w": 46
+      }
+     ],
+     "rosa": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 59,
+       "y": 66.5,
+       "w": 35
+      }
+     ],
+     "blueberry": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 27,
+       "y": 63.5,
+       "w": 47
+      }
+     ]
+    }
+   },
+   {
+    "id": "feliznavidad",
+    "name": "Feliz navidad",
+    "image": "img/fotos/adorno-feliznavidad-d1f4767f.webp",
+    "parpadea": true,
+    "sobre": {
+     "girasol": [
+      null,
+      null,
+      null,
+      {
+       "x": 56,
+       "y": 51.5,
+       "w": 38
+      }
+     ],
+     "bonsai": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 63,
+       "y": 59,
+       "w": 60
+      }
+     ],
+     "pino": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 24,
+       "y": 55,
+       "w": 60
+      }
+     ],
+     "araucaria": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 73,
+       "y": 49.5,
+       "w": 60
+      }
+     ],
+     "rosa": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 35.5,
+       "y": 64,
+       "w": 52
+      }
+     ],
+     "blueberry": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 74,
+       "y": 56.5,
+       "w": 60
+      }
+     ]
+    }
+   },
+   {
+    "id": "navidad",
+    "name": "navidad",
+    "image": "img/fotos/adorno-navidad-d4062a9f.webp",
+    "sobre": {
+     "girasol": [
+      null,
+      null,
+      null,
+      {
+       "x": 64.5,
+       "y": 52,
+       "w": 60
+      }
+     ],
+     "bonsai": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 64.5,
+       "y": 48.5,
+       "w": 60
+      }
+     ],
+     "pino": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 25,
+       "y": 53.5,
+       "w": 60
+      }
+     ],
+     "araucaria": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 73.5,
+       "y": 49.5,
+       "w": 60
+      }
+     ],
+     "rosa": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 46,
+       "y": 58.5,
+       "w": 39
+      }
+     ],
+     "blueberry": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "x": 74,
+       "y": 54.5,
+       "w": 60
       }
      ]
     }
