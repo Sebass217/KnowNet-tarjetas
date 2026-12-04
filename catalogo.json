@@ -1,7 +1,7 @@
 {
  "format": 1,
- "published": "2026-12-03T13:40:13.861Z",
- "signature": "9a7203ad44e2",
+ "published": "2026-12-04T06:43:46.032Z",
+ "signature": "dcbdd800e891",
  "version": 3,
  "branches": {
   "origin": {
@@ -34,10 +34,10 @@
    "desc": "Del Sistema Solar al universo observable: escalas que marean.",
    "family": "Ciencias",
    "gift": "nada",
-   "version": "1a2a1391b526",
+   "version": "3577e7a44e6d",
    "file": "ramas/astro.json",
-   "ideas": 7,
-   "bytes": 174383
+   "ideas": 8,
+   "bytes": 176327
   },
   "fis": {
    "name": "Física",
@@ -106,10 +106,10 @@
    "desc": "Cuerpos y comportamientos sorprendentes, con fotos.",
    "family": "Naturaleza",
    "gift": "nada",
-   "version": "ea2df15482e6",
+   "version": "9aa1aaf619cb",
    "file": "ramas/zoo.json",
-   "ideas": 8,
-   "bytes": 807346
+   "ideas": 9,
+   "bytes": 860955
   },
   "arte": {
    "name": "Arte",
@@ -121,10 +121,10 @@
    "desc": "Obras que cambiaron la forma de mirar, con sus imágenes.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "5b3f3aea287b",
+   "version": "0807fd604d3b",
    "file": "ramas/arte.json",
-   "ideas": 8,
-   "bytes": 1521035
+   "ideas": 9,
+   "bytes": 1633647
   },
   "hist": {
    "name": "Historia",
@@ -135,10 +135,10 @@
    "desc": "Cómo llegamos hasta aquí: Roma y los momentos que cambiaron el mundo.",
    "family": "Humanidades",
    "gift": "nada",
-   "version": "b8713cfc54d8",
+   "version": "d696677a0934",
    "file": "ramas/hist.json",
-   "ideas": 7,
-   "bytes": 191001
+   "ideas": 8,
+   "bytes": 193187
   },
   "mate": {
    "name": "Matemáticas",
@@ -167,10 +167,10 @@
    "subtitle": "De todo un poco",
    "desc": "Costumbres, símbolos e historias que conviene conocer.",
    "gift": "nada",
-   "version": "5c8432fc6e84",
+   "version": "875be0ea13f0",
    "file": "ramas/cgen.json",
-   "ideas": 5,
-   "bytes": 110094
+   "ideas": 7,
+   "bytes": 140999
   },
   "cjap": {
    "name": "Cultura japonesa",
@@ -185,10 +185,10 @@
    "subtitle": "Japón",
    "desc": "Estética, oficios y formas de mirar de Japón.",
    "gift": "bonsai",
-   "version": "2c0b9fd999af",
+   "version": "2d3e41d502b3",
    "file": "ramas/cjap.json",
-   "ideas": 5,
-   "bytes": 638428
+   "ideas": 7,
+   "bytes": 811384
   },
   "cind": {
    "name": "Cultura india",
@@ -203,10 +203,10 @@
    "subtitle": "India",
    "desc": "Relatos, fiestas y saberes de la India.",
    "gift": "nada",
-   "version": "f58f6d299303",
+   "version": "b4f59c35bb91",
    "file": "ramas/cind.json",
-   "ideas": 5,
-   "bytes": 327529
+   "ideas": 6,
+   "bytes": 329562
   },
   "salm": {
    "name": "Salud mental",
@@ -257,10 +257,10 @@
    "hub": "cult",
    "family": "Culturas",
    "gift": "nada",
-   "version": "42c929e026c4",
+   "version": "a0878639806d",
    "file": "ramas/litera.json",
-   "ideas": 6,
-   "bytes": 505426
+   "ideas": 7,
+   "bytes": 676124
   }
  },
  "hubs": {
@@ -363,6 +363,10 @@
   [
    "AR4",
    "CJ4"
+  ],
+  [
+   "CJ6",
+   "F9"
   ]
  ],
  "logros": [
@@ -439,7 +443,7 @@
    "desc": "El espiritu navideño se puede apreciar.",
    "rule": {
     "type": "total",
-    "n": 1
+    "n": 10
    },
    "medal": {
     "shape": "moneda",
